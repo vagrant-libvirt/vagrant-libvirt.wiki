@@ -25,3 +25,5 @@ kvm_intel             170181  0
 kvm                   554609  1 kvm_intel
 irqbypass              13503  1 kvm
 ```
+
+Also make sure to restart system after initial package installation on the host.
